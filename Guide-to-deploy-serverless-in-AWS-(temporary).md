@@ -34,7 +34,8 @@
 }
 `````
 then click apply policy.
-set your Role in AWS console Lambda function under the permission tab.
+
+5. set your Role in AWS console Lambda function under the permission tab.
 
 Lambda services -> (your lambda function) -> configurations -> set Role(the role you created earlier choose from existing roles)
 
