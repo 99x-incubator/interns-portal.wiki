@@ -3,7 +3,7 @@
 1. deploy serverless code using `````sls deploy`````
 2. set Table access configurations by creating a policy in IAM service -> Roles -> create new role 
 3. then add policy by permissions -> create role policy -> select custom policy
-4. there you should add this code to where TABLE_NAME should be the name of the table you created in dyanamoDB service
+4. there you should add this code to where TABLE_NAME should be the name of the table you created in dyanamoDB service and REGION where you hosted your DyanamoDB.
 `````
 {
     "Version": "2012-10-17",
@@ -18,7 +18,7 @@
                 "dynamodb:UpdateItem"
             ],
             "Effect": "Allow",
-            "Resource": "arn:aws:dynamodb:us-east-1:*:table/TABLE_NAME"
+            "Resource": "arn:aws:dynamodb:REGION:*:table/TABLE_NAME"
         },
         {
             "Sid": "",
