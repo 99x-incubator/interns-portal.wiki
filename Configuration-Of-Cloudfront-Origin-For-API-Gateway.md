@@ -7,4 +7,17 @@ Edge locations are a data centers those are distributed world wide. AWS has a bi
 For web distributions AWS use HTTP or HTTPS protocol users can speed up .html, .css, .php and .js file delivery using this service. 
 
 ## 2.RTMP 
+This service speedup distribution of your streaming media files using Adobe Flash Media Server's RTMP protocol.An RTMP distribution allows an end user to begin playing a media file before the file has finished downloading from a CloudFront edge location.
+
+**In this documentaion we discuss how to configure cloud front origin for your existing API gateway.**
+
+1. [Start Create AWS cloud front](https://console.aws.amazon.com/cloudfront/home)
+2. Now you have two option to create cloud front. Api gateway communicate with web contents then we need to select web
+
+3.
+
+
+ 
+
+
 
